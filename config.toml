@@ -1,0 +1,4 @@
+project_id = "mzdajfmutmzbueswfzbg"
+
+[functions.notify-property-match]
+verify_jwt = false
